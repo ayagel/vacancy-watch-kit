@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+state.json
+config.private.*
+evidence/
+reports/
+task-log/
+closed-findings/
